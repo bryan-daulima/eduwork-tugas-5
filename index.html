@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Profile - Bryan Daulima</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm custom-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#welcome">Bryan<span class="text-warning">.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#welcome">Welcome</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#produk">Produk</a></li>
+          <li class="nav-item ms-lg-2">
+            <button class="btn btn-warning btn-sm fw-semibold px-3" data-bs-toggle="modal" data-bs-target="#contactModal">
+              <i class="bi bi-envelope-fill me-1"></i>Kontak
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ WELCOME (HERO) ============ -->
+  <header id="welcome" class="welcome-section">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6 text-center text-lg-start">
+          <p class="welcome-eyebrow mb-2"><i class="bi bi-stars me-1"></i>Personal Profile</p>
+          <h1 class="display-4 fw-bold mb-3">Welcome to my <span class="text-warning">Personal Profile</span></h1>
+          <p class="lead text-secondary mb-4">
+            Halo, saya Bryan Daulima — seorang Web Developer. Selamat datang di halaman profil
+            pribadi saya. Scroll ke bawah untuk mengenal saya lebih dekat dan melihat portofolio saya.
+          </p>
+          <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start">
+            <a href="#about" class="btn btn-primary btn-lg px-4">About Me</a>
+            <a href="#portfolio" class="btn btn-outline-primary btn-lg px-4">Lihat Portfolio</a>
+          </div>
+        </div>
+        <div class="col-lg-6 order-first order-lg-last">
+          <img src="https://placehold.co/600x450/2563eb/ffffff?text=Bryan+Daulima"
+            alt="Foto Profil" class="img-fluid rounded-4 shadow welcome-img">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ ABOUT ME (2 KOLOM: foto + deskripsi) ============ -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold text-primary">About Me</h2>
+        <p class="text-secondary">Sedikit cerita tentang diri saya</p>
+      </div>
+
+      <div class="row align-items-center g-5">
+        <!-- Kolom 1: Foto -->
+        <div class="col-md-5 text-center">
+          <img src="https://placehold.co/450x500/1d4ed8/ffffff?text=Foto+Saya"
+            alt="Foto About Me" class="img-fluid rounded-4 shadow about-img">
+        </div>
+
+        <!-- Kolom 2: Deskripsi -->
+        <div class="col-md-7">
+          <h3 class="fw-bold mb-3">Bryan Daulima</h3>
+          <p class="text-secondary">
+            Saya seorang Web Developer yang antusias membangun antarmuka web yang modern,
+            responsif, dan mudah digunakan. Saya menyukai proses belajar hal baru dan
+            mengubah ide menjadi produk nyata melalui kode.
+          </p>
+          <p class="text-secondary mb-4">
+            Saya berpengalaman menggunakan HTML, CSS, JavaScript, dan framework seperti
+            Bootstrap untuk membuat tampilan yang rapi di semua perangkat.
+          </p>
+
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <div class="about-info"><i class="bi bi-person-fill text-primary me-2"></i><strong>Nama:</strong> Bryan Daulima</div>
+            </div>
+            <div class="col-sm-6">
+              <div class="about-info"><i class="bi bi-mortarboard-fill text-primary me-2"></i><strong>Pendidikan:</strong> S1 Teknik Informatika</div>
+            </div>
+            <div class="col-sm-6">
+              <div class="about-info"><i class="bi bi-briefcase-fill text-primary me-2"></i><strong>Pekerjaan:</strong> Web Developer</div>
+            </div>
+            <div class="col-sm-6">
+              <div class="about-info"><i class="bi bi-geo-alt-fill text-primary me-2"></i><strong>Lokasi:</strong> Indonesia</div>
+            </div>
+          </div>
+
+          <div class="mt-4 d-flex gap-2">
+            <a href="#" class="btn btn-outline-primary btn-sm" aria-label="GitHub" title="GitHub"><i class="bi bi-github"></i></a>
+            <a href="#" class="btn btn-outline-primary btn-sm" aria-label="LinkedIn" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="btn btn-outline-primary btn-sm" aria-label="Instagram" title="Instagram"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PORTFOLIO (image carousel) ============ -->
+  <section id="portfolio" class="py-5 bg-white">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold text-primary">Portfolio</h2>
+        <p class="text-secondary">Beberapa proyek yang pernah saya kerjakan</p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-9">
+          <div id="portfolioCarousel" class="carousel slide shadow rounded-4 overflow-hidden" data-bs-ride="carousel">
+            <!-- Indicators -->
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#portfolioCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+
+            <!-- Slides -->
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="https://placehold.co/1000x500/f97316/ffffff?text=Proyek+1" class="d-block w-100" alt="Proyek 1">
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Landing Page</h5>
+                  <p>Landing page modern &amp; responsif dengan HTML, CSS, dan Bootstrap.</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="https://placehold.co/1000x500/0f172a/ffffff?text=Proyek+2" class="d-block w-100" alt="Proyek 2">
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Company Profile</h5>
+                  <p>Website company profile multi-halaman dengan navigasi yang rapi.</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="https://placehold.co/1000x500/7c3aed/ffffff?text=Proyek+3" class="d-block w-100" alt="Proyek 3">
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Dashboard</h5>
+                  <p>Dashboard interaktif dengan komponen UI dari Bootstrap.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#portfolioCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#portfolioCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kartu proyek (klik untuk detail via modal) -->
+      <div class="row g-4 mt-2">
+        <div class="col-md-4">
+          <div class="card portfolio-card h-100 border-0 shadow-sm" role="button"
+            data-bs-toggle="modal" data-bs-target="#projectModal"
+            data-title="Landing Page" data-img="https://placehold.co/600x350/f97316/ffffff?text=Proyek+1"
+            data-desc="Landing page modern dan responsif yang dibangun dengan HTML, CSS, dan Bootstrap 5.">
+            <img src="https://placehold.co/350x200/f97316/ffffff?text=Proyek+1" class="card-img-top" alt="Proyek 1">
+            <div class="card-body text-center">
+              <h3 class="h5 text-primary-emphasis">Landing Page</h3>
+              <p class="text-secondary mb-0">Klik untuk detail.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card portfolio-card h-100 border-0 shadow-sm" role="button"
+            data-bs-toggle="modal" data-bs-target="#projectModal"
+            data-title="Company Profile" data-img="https://placehold.co/600x350/0f172a/ffffff?text=Proyek+2"
+            data-desc="Website company profile dengan beberapa halaman dan navigasi yang rapi, dioptimalkan untuk mobile.">
+            <img src="https://placehold.co/350x200/0f172a/ffffff?text=Proyek+2" class="card-img-top" alt="Proyek 2">
+            <div class="card-body text-center">
+              <h3 class="h5 text-primary-emphasis">Company Profile</h3>
+              <p class="text-secondary mb-0">Klik untuk detail.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card portfolio-card h-100 border-0 shadow-sm" role="button"
+            data-bs-toggle="modal" data-bs-target="#projectModal"
+            data-title="Dashboard" data-img="https://placehold.co/600x350/7c3aed/ffffff?text=Proyek+3"
+            data-desc="Dashboard interaktif dengan komponen UI dari Bootstrap untuk menampilkan data secara dinamis.">
+            <img src="https://placehold.co/350x200/7c3aed/ffffff?text=Proyek+3" class="card-img-top" alt="Proyek 3">
+            <div class="card-body text-center">
+              <h3 class="h5 text-primary-emphasis">Dashboard</h3>
+              <p class="text-secondary mb-0">Klik untuk detail.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUK (E-COMMERCE - dibuat dengan JavaScript) ============ -->
+  <section id="produk" class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold text-primary">Produk</h2>
+        <p class="text-secondary">Daftar produk yang ditampilkan menggunakan JavaScript</p>
+      </div>
+
+      <!-- Tombol filter kategori (Tugas 2: filter berdasarkan kategori) -->
+      <div id="filterButtons" class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+        <button type="button" class="btn btn-primary btn-sm filter-btn active" data-kategori="semua">Semua</button>
+        <button type="button" class="btn btn-outline-primary btn-sm filter-btn" data-kategori="Elektronik">Elektronik</button>
+        <button type="button" class="btn btn-outline-primary btn-sm filter-btn" data-kategori="Fashion">Fashion</button>
+        <button type="button" class="btn btn-outline-primary btn-sm filter-btn" data-kategori="Makanan">Makanan</button>
+      </div>
+
+      <!-- Daftar produk diisi otomatis oleh JavaScript (looping) -->
+      <div id="productList" class="row g-4"></div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="custom-footer text-center text-white py-4">
+    <div class="container">
+      &copy; 2024 Bryan Daulima. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- ============ MODAL: KONTAK ============ -->
+  <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title" id="contactModalLabel"><i class="bi bi-envelope-fill me-2"></i>Hubungi Saya</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="mb-3">
+              <label for="namaInput" class="form-label">Nama</label>
+              <input type="text" class="form-control" id="namaInput" placeholder="Masukkan nama Anda">
+            </div>
+            <div class="mb-3">
+              <label for="emailInput" class="form-label">Email</label>
+              <input type="email" class="form-control" id="emailInput" placeholder="nama@email.com">
+            </div>
+            <div class="mb-3">
+              <label for="pesanInput" class="form-label">Pesan</label>
+              <textarea class="form-control" id="pesanInput" rows="3" placeholder="Tulis pesan Anda..."></textarea>
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+          <button type="button" class="btn btn-primary">Kirim Pesan</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ MODAL: DETAIL PROYEK ============ -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header">
+          <h5 class="modal-title text-primary" id="projectModalLabel">Detail Proyek</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img src="" alt="Detail Proyek" id="projectModalImg" class="img-fluid rounded-3 mb-3">
+          <p class="text-secondary" id="projectModalDesc"></p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom script: isi modal detail proyek secara dinamis -->
+  <script>
+    const projectModal = document.getElementById('projectModal');
+    projectModal.addEventListener('show.bs.modal', function (event) {
+      const card = event.relatedTarget;
+      projectModal.querySelector('#projectModalLabel').textContent = card.getAttribute('data-title');
+      projectModal.querySelector('#projectModalImg').src = card.getAttribute('data-img');
+      projectModal.querySelector('#projectModalDesc').textContent = card.getAttribute('data-desc');
+    });
+  </script>
+
+  <!-- ============ SCRIPT E-COMMERCE (Tugas 1 & 2) ============ -->
+  <script>
+    // -------- Tugas 1a: array data produk (nama, harga, deskripsi, gambar) --------
+    const produk = [
+      {
+        nama: 'Headphone Wireless',
+        harga: 350000,
+        deskripsi: 'Headphone bluetooth dengan suara jernih dan baterai tahan lama.',
+        gambar: 'https://placehold.co/400x300/2563eb/ffffff?text=Headphone',
+        kategori: 'Elektronik'
+      },
+      {
+        nama: 'Smartwatch Sport',
+        harga: 525000,
+        deskripsi: 'Jam tangan pintar dengan fitur monitor detak jantung dan langkah.',
+        gambar: 'https://placehold.co/400x300/1d4ed8/ffffff?text=Smartwatch',
+        kategori: 'Elektronik'
+      },
+      {
+        nama: 'Kaos Polos Premium',
+        harga: 89000,
+        deskripsi: 'Kaos katun combed 30s yang adem dan nyaman dipakai sehari-hari.',
+        gambar: 'https://placehold.co/400x300/f97316/ffffff?text=Kaos',
+        kategori: 'Fashion'
+      },
+      {
+        nama: 'Sneakers Casual',
+        harga: 275000,
+        deskripsi: 'Sepatu sneakers ringan dengan desain modern untuk gaya santai.',
+        gambar: 'https://placehold.co/400x300/7c3aed/ffffff?text=Sneakers',
+        kategori: 'Fashion'
+      },
+      {
+        nama: 'Kopi Arabika 250g',
+        harga: 65000,
+        deskripsi: 'Biji kopi arabika pilihan dengan aroma khas dan rasa yang nikmat.',
+        gambar: 'https://placehold.co/400x300/0f172a/ffffff?text=Kopi',
+        kategori: 'Makanan'
+      },
+      {
+        nama: 'Cokelat Premium',
+        harga: 45000,
+        deskripsi: 'Cokelat batangan lembut dengan kandungan kakao tinggi.',
+        gambar: 'https://placehold.co/400x300/16a34a/ffffff?text=Cokelat',
+        kategori: 'Makanan'
+      }
+    ];
+
+    const productList = document.getElementById('productList');
+
+    // format angka menjadi format Rupiah
+    function formatRupiah(angka) {
+      return 'Rp ' + angka.toLocaleString('id-ID');
+    }
+
+    // -------- Tugas 1b: menampilkan produk dengan looping --------
+    function tampilkanProduk(daftar) {
+      productList.innerHTML = '';
+
+      if (daftar.length === 0) {
+        productList.innerHTML =
+          '<p class="text-center text-secondary">Produk tidak ditemukan.</p>';
+        return;
+      }
+
+      // looping setiap produk lalu buat kartunya
+      daftar.forEach(function (item) {
+        const kolom = document.createElement('div');
+        kolom.className = 'col-sm-6 col-lg-4';
+        kolom.innerHTML =
+          '<div class="card product-card h-100 border-0 shadow-sm">' +
+            '<img src="' + item.gambar + '" class="card-img-top" alt="' + item.nama + '">' +
+            '<div class="card-body d-flex flex-column">' +
+              '<span class="badge bg-primary-subtle text-primary-emphasis align-self-start mb-2">' + item.kategori + '</span>' +
+              '<h3 class="h5 fw-bold">' + item.nama + '</h3>' +
+              '<p class="text-secondary small flex-grow-1">' + item.deskripsi + '</p>' +
+              '<div class="fw-bold text-primary fs-5 mb-2">' + formatRupiah(item.harga) + '</div>' +
+              '<button type="button" class="btn btn-primary btn-sm w-100">' +
+                '<i class="bi bi-cart-plus me-1"></i>Beli Sekarang' +
+              '</button>' +
+            '</div>' +
+          '</div>';
+        productList.appendChild(kolom);
+      });
+    }
+
+    // -------- Tugas 2: filter produk berdasarkan kategori --------
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    filterButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        // ubah tampilan tombol aktif
+        filterButtons.forEach(function (b) {
+          b.classList.remove('active', 'btn-primary');
+          b.classList.add('btn-outline-primary');
+        });
+        btn.classList.add('active', 'btn-primary');
+        btn.classList.remove('btn-outline-primary');
+
+        const kategori = btn.getAttribute('data-kategori');
+        if (kategori === 'semua') {
+          tampilkanProduk(produk);
+        } else {
+          const hasil = produk.filter(function (item) {
+            return item.kategori === kategori;
+          });
+          tampilkanProduk(hasil);
+        }
+      });
+    });
+
+    // tampilkan semua produk saat halaman pertama dibuka
+    tampilkanProduk(produk);
+  </script>
+</body>
+</html>
